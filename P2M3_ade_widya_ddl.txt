@@ -1,0 +1,24 @@
+1. URL Dataset : 
+https://www.kaggle.com/datasets/neloybarman018/daraz-11-11-top-selling-product-data?select=Top_Selling_Product_Data.csv
+
+2. Syntax DDL :
+CREATE TABLE table_m3 (
+    "Category" VARCHAR(100),
+    "SubCategory" VARCHAR(100),
+    "Title" TEXT,
+    "Original Price" INT,
+    "Discount Price" INT,
+    "Discount" NUMERIC(4,1),
+    "Seller Name" VARCHAR(100),
+    "Number of Ratings" INT,
+    "Positive Seller Ratings" INT,
+    "Ship On Time" INT,
+    "Chat Response Rate" INT,
+    "Delivery Type" VARCHAR(50),
+    "Flagship Store" VARCHAR(10),
+    "No. of products to be sold" NUMERIC(10,2),
+    "Sell percentage to increase" INT
+);
+
+3. Syntax DML
+\COPY table_m3 FROM '/P2M3_ade_widya_data_raw.csv' DELIMITER ',' CSV HEADER;
